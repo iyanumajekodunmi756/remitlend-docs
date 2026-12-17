@@ -1,11 +1,19 @@
 # Contributor Wiki (In-Repo)
 
-This folder is a GitHub Wiki-style set of documents that live in the repo so they can be reviewed via PRs.
+This folder contains a GitHub‑Wiki‑style collection of technical documents that live in the repository so they can be reviewed via PRs.
 
-## Contents
+**Before contributing, please read the [CONTRIBUTING.md](../CONTRIBUTING.md) guide** for style guidelines, templates, and PR expectations.
 
-- [Soroban Contract State Machine](./contract-state-machine.md)
-- [Indexer ↔ Database Sync Flow](./indexer-sync-flow.md)
-- [Frontend “Standard Library” Patterns](./frontend-patterns.md)
+## Wiki Contents
 
-- [Soroban Contract Reference](../contracts-reference.md) — Public functions, emitted events, error codes, and storage keys for all four contracts.
+| Document                                                 | Summary                                                             |
+| -------------------------------------------------------- | ------------------------------------------------------------------- |
+| [architecture.md](./architecture.md)                     | System architecture overview with component diagrams and data flows |
+| [contract-state-machine.md](./contract-state-machine.md) | Soroban contract state‑machine diagram and description              |
+| [indexer-sync-flow.md](./indexer-sync-flow.md)           | Data sync flow between the indexer and the database                 |
+| [frontend-patterns.md](./frontend-patterns.md)           | Common frontend patterns and "standard library" components          |
+| [Soroban Contract Reference](../contracts-reference.md)  | Public functions, emitted events, error codes, and storage keys for all four contracts |
+
+---
+
+> **Note**: Keep all links relative so they work on GitHub.
